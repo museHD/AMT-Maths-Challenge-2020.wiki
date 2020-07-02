@@ -1,4 +1,4 @@
 Welcome to the AMT-Maths-Challenge-2020 wiki!
 
-#NICE
+ # Demonstrations for questions 1(c,d), 2(a,b,c,d), 5(a,b,c)
 
